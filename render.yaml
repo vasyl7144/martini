@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: crypto-dashboard
+    runtime: node
+    buildCommand: ln -s src/app app && npm install && npm run build
+    startCommand: node .next/standalone/server.js
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
